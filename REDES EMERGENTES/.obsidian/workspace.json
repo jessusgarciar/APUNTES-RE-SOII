@@ -1,0 +1,213 @@
+{
+  "main": {
+    "id": "851f2759ac728662",
+    "type": "split",
+    "children": [
+      {
+        "id": "08099d3f346b3e07",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a611041a404a607f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "UNIDAD I/SEMANA 1/26-AGOSTO-2025.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "26-AGOSTO-2025"
+            }
+          },
+          {
+            "id": "fb0f69166a1ab263",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "UNIDAD I/SEMANA 1/27-AGOSTO-2025.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "27-AGOSTO-2025"
+            }
+          },
+          {
+            "id": "791dd8f7c92fb552",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "UNIDAD I/SEMANA 2/02-SEPTIEMBRE-2025.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "02-SEPTIEMBRE-2025"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ee61be7c8b402713",
+    "type": "split",
+    "children": [
+      {
+        "id": "e80ddc75013c9944",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c783b6877bf795ee",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "c6643ea8fbed0141",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "590fd8baec6b01b2",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "c393388d5c6c4697",
+    "type": "split",
+    "children": [
+      {
+        "id": "0bcc243470029ec7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fa32da4935b4e24c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "UNIDAD I/SEMANA 1/26-AGOSTO-2025.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 26-AGOSTO-2025"
+            }
+          },
+          {
+            "id": "d82f9c612cf0d1a5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "UNIDAD I/SEMANA 1/26-AGOSTO-2025.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 26-AGOSTO-2025"
+            }
+          },
+          {
+            "id": "e83562b40c3fda69",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "17959048def56dea",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "UNIDAD I/SEMANA 1/26-AGOSTO-2025.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 26-AGOSTO-2025"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "c783b6877bf795ee",
+  "lastOpenFiles": [
+    "UNIDAD I/SEMANA 2/01-SEPTIEMBRE-2025.md",
+    "UNIDAD I/SEMANA 2/02-SEPTIEMBRE-2025.md",
+    "UNIDAD I/SEMANA 1/27-AGOSTO-2025.md",
+    "UNIDAD I/SEMANA 2",
+    "UNIDAD I/SEMANA 1/26-AGOSTO-2025.md",
+    "UNIDAD I/SEMANA 1/25-AGOSTO-2025.md",
+    "UNIDAD I/SEMANA 1/Welcome.md",
+    "UNIDAD I",
+    "UNIDAD I/SEMANA 1"
+  ]
+}
